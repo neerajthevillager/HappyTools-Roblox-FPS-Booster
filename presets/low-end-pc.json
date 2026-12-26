@@ -1,0 +1,8 @@
+{
+  "DFIntTaskSchedulerTargetFps": 999,
+  "FFlagDebugGraphicsPreferD3D10": true,
+  "FFlagDebugDisableOTAMUpdate": true,
+  "DFIntTextureQualityOverride": 1,
+  "FIntRenderShadowIntensity": 0,
+  "FFlagGlobalWindRendering": false
+}
