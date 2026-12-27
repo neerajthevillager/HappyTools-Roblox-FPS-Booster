@@ -4,7 +4,7 @@
 
 **Maximize your frame rates, configure FastFlags, and eliminate lag on Windows with zero memory injection.**
 
-### 📥 [Direct Download: HappyTools v1.0.0 (ZIP — 1.45 MB)](https://github.com/neerajthevillager/HappyTools-Roblox-FPS-Booster/releases/download/1.0.0/HappyTools.zip)
+### 📥 [Direct Download: HappyTools v1.0.0 (ZIP — 1.47 MB)](https://github.com/neerajthevillager/HappyTools-Roblox-FPS-Booster/releases/download/1.0.0/HappyTools.zip)
 
 *Ultra-lightweight archive (< 2 MB) — downloads in seconds even on slow or unstable internet connections.*
 
@@ -46,7 +46,7 @@ Most FPS boosters run heavy background processes that eat your RAM or rely on ri
 
 ## 📥 How to Install & Use
 
-1. Click **[Direct Download: HappyTools v1.0.0 (ZIP)](https://github.com/neerajthevillager/HappyTools-Roblox-FPS-Booster/releases/download/1.0.0/HappyTools.zip)** — the archive weighs **less than 20 MB (15 MB)**, so it downloads almost instantly even on slow connections.
+1. Click **[Direct Download: HappyTools v1.0.0 (ZIP)](https://github.com/neerajthevillager/HappyTools-Roblox-FPS-Booster/releases/download/1.0.0/HappyTools.zip)** — the archive weighs **less than 4 MB (10 MB)**, so it downloads almost instantly even on slow connections.
 2. Extract `HappyTools.exe` into a separate folder on your drive (for example, `C:\HappyTools`).
 3. Right-click **`HappyTools.exe`** and select **Run as administrator** *(recommended so the utility can properly apply system scheduling and client optimizations)*.
 4. Choose your preferred optimization preset (or customize FastFlags) and click **Apply**.
