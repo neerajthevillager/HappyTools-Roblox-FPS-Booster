@@ -4,9 +4,9 @@
 
 **Maximize your frame rates, configure FastFlags, and eliminate lag on Windows with zero memory injection.**
 
-### 📥 [Direct Download: HappyTools v1.0.0 (ZIP — 2 MB)](https://github.com/neerajthevillager/HappyTools-Roblox-FPS-Booster/releases/download/1.0.0/HappyTools.zip)
+### 📥 [Direct Download: HappyTools v1.0.0 (ZIP — 1.7 MB)](https://github.com/neerajthevillager/HappyTools-Roblox-FPS-Booster/releases/download/1.0.0/HappyTools.zip)
 
-*Ultra-lightweight archive (< 15 MB) — downloads in seconds even on slow or unstable internet connections.*
+*Ultra-lightweight archive (< 20 MB) — downloads in seconds even on slow or unstable internet connections.*
 
 </div>
 
@@ -20,7 +20,7 @@ Most FPS boosters run heavy background processes that eat your RAM or rely on ri
 | :--- | :---: | :---: | :---: |
 | **True FPS Unlock & Frame Pacing** | ✅ Yes | ✅ Yes | ❌ Often buggy |
 | **Visual FastFlags Manager (No JSON editing)** | ✅ Built-in UI | ❌ Manual only | ❌ None |
-| **Download Size (Slow Internet Friendly)** | 🟢 **7 MB (< 15 MB)** | 🟡 5–15 MB | 🔴 100+ MB |
+| **Download Size (Slow Internet Friendly)** | 🟢 **18 MB (< 20 MB)** | 🟡 5–15 MB | 🔴 100+ MB |
 | **Safe with Hyperion / Byfron Anti-Cheat** | ✅ 100% Safe | ⚠️ Varies | ⚠️ Risky hooks |
 | **One-Click Cache & Lag Fixer** | ✅ Included | ❌ None | ✅ Included |
 
@@ -46,7 +46,7 @@ Most FPS boosters run heavy background processes that eat your RAM or rely on ri
 
 ## 📥 How to Install & Use
 
-1. Click **[Direct Download: HappyTools v1.0.0 (ZIP)](https://github.com/neerajthevillager/HappyTools-Roblox-FPS-Booster/releases/download/1.0.0/HappyTools.zip)** — the archive weighs **less than 10 MB (10 MB)**, so it downloads almost instantly even on slow connections.
+1. Click **[Direct Download: HappyTools v1.0.0 (ZIP)](https://github.com/neerajthevillager/HappyTools-Roblox-FPS-Booster/releases/download/1.0.0/HappyTools.zip)** — the archive weighs **less than 7 MB (18 MB)**, so it downloads almost instantly even on slow connections.
 2. Extract `HappyTools.exe` into a separate folder on your drive (for example, `C:\HappyTools`).
 3. Right-click **`HappyTools.exe`** and select **Run as administrator** *(recommended so the utility can properly apply system scheduling and client optimizations)*.
 4. Choose your preferred optimization preset (or customize FastFlags) and click **Apply**.
